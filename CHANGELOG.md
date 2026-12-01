@@ -1,5 +1,19 @@
 # Changelog
 
+## [1.8.0](https://github.com/fishaudio/fish-audio-python/compare/fish-audio-sdk-v1.7.0...fish-audio-sdk-v1.8.0) (2026-12-01)
+
+
+### Features
+
+* **errors:** expose response headers on APIError ([#188](https://github.com/fishaudio/fish-audio-python/issues/188)) ([47a9c09](https://github.com/fishaudio/fish-audio-python/commit/47a9c090491d96a1baf0c1a40ff988074f930a4e))
+* expose response headers on streams and results ([#190](https://github.com/fishaudio/fish-audio-python/issues/190)) ([573a0da](https://github.com/fishaudio/fish-audio-python/commit/573a0da6be784c10a48d055a583dc1fa687a2bf8))
+
+
+### Bug Fixes
+
+* raise APIError for every error response body ([#196](https://github.com/fishaudio/fish-audio-python/issues/196)) ([f8c5c71](https://github.com/fishaudio/fish-audio-python/commit/f8c5c715155351785960076c6fac55cd7499a3a9))
+* warn when a retiring model (s1, transcribe-1) is used ([#179](https://github.com/fishaudio/fish-audio-python/issues/179)) ([7994959](https://github.com/fishaudio/fish-audio-python/commit/7994959cdc6cdc2d129333fe116a265e54ecbb66))
+
 ## [1.7.0](https://github.com/fishaudio/fish-audio-python/compare/fish-audio-sdk-v1.6.0...fish-audio-sdk-v1.7.0) (2026-11-27)
 
 
